@@ -200,7 +200,7 @@ export default function Dashboard({
         <div className="relative z-10 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-indigo-400">
             <SlidersHorizontal className="w-3.5 h-3.5" />
-            Designed for 4.5+ YOE Senior Candidates
+            Designed for Senior Candidates
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight font-sans">
             Advanced SQL Practice Playground
