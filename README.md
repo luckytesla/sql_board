@@ -1,25 +1,102 @@
-<<<<<<< HEAD
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SQL Board
 
-# Run and deploy your AI Studio app
+An interactive SQL practice platform where you can solve SQL questions, learn concepts, and practice queries directly in your browser.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/75f1f442-9a91-4cc9-810e-67350ffab2bd
+**Use the application here:**
 
-## Run Locally
+👉 **https://sql-board.vercel.app/**
 
-**Prerequisites:**  Node.js
+No installation or setup is required. Simply open the link and start practicing SQL.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-=======
-# sql_board
-interface to practice SQL
->>>>>>> ff000f8d0e7a6073d2f55491ea9bacce34ba4a42
+## ✨ Features
+
+* Interactive SQL Playground
+* Practice SQL queries in your browser
+* SQL Theory Questions
+* Window Functions Practice
+* Beginner to Intermediate SQL Problems
+* Instant query execution
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* TypeScript
+* Vite
+* SQL.js
+* Vercel (Hosting)
+
+---
+
+## 📷 Screenshots
+
+(Add screenshots of your dashboard here.)
+
+---
+
+## 💻 Run Locally
+
+### Prerequisites
+
+* Node.js (v18 or later)
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/luckytesla/sql_board.git
+```
+
+Move into the project folder:
+
+```bash
+cd sql_board
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🌐 Deployment
+
+The application is hosted on **Vercel**.
+
+Live URL:
+
+https://sql-board.vercel.app/
+
+---
+
+## 🤝 Contributing
+
+Contributions, feature requests, and bug reports are welcome.
+
+Feel free to fork this repository and submit a Pull Request.
+
+---
+
+## 📄 License
+
+This project is available under the MIT License.
