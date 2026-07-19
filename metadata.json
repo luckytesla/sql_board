@@ -1,0 +1,6 @@
+{
+  "name": "SQL Practice Playground",
+  "description": "An interactive SQL training app for advanced practitioners with categories covering Window Functions, CTEs, Query Optimization, and Complex Joins, featuring a live in-browser SQL execution engine, database schemas, and instant feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
